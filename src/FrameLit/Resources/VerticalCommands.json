@@ -1,0 +1,1040 @@
+[
+  {
+    "activationArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [1,23],
+              [5,1]
+            ],
+            "id": "4B4269F2-71FA-4D55-BAC3-5326977D2E65"
+          }
+        ]
+      },
+      "available": true,
+      "enabled": true
+    },
+    "axis": "vertical",
+    "category": "custom",
+    "id": "AC3CD641-34E6-4170-9FCB-81B83E99AC05",
+    "targetArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [0,0],
+              [6,24]
+            ],
+            "id": "81E84D7A-9407-41CF-B2BA-B9C8488361C5"
+          }
+        ]
+      },
+      "available": true
+    },
+    "keyboardShortcut": {
+      "available": true,
+      "enabled": true,
+      "shortcut": {
+        "carbonKeyCode": 123,
+        "carbonModifiers": 6144
+      }
+    },
+    "legacyKey": "expandWindowWestComboKey",
+    "name": "command:default.name.left",
+    "visibleInGreenButtonMenu": {
+      "available": true,
+      "enabled": true
+    },
+    "visibleInMenuBar": {
+      "available": true,
+      "enabled": true
+    }
+  },
+  {
+    "activationArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [6,23],
+              [5,1]
+            ],
+            "id": "CC0E9A84-9BF2-48F3-AA7A-249899258CA6"
+          }
+        ]
+      },
+      "available": true,
+      "enabled": true
+    },
+    "axis": "vertical",
+    "category": "custom",
+    "id": "00027EBE-65E3-4F09-B864-F060EE6E3FCC",
+    "targetArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [6,0],
+              [6,24]
+            ],
+            "id": "83493AD8-CB4D-4F2C-B1A5-8B991B798322"
+          }
+        ]
+      },
+      "available": true
+    },
+    "keyboardShortcut": {
+      "available": true,
+      "enabled": true,
+      "shortcut": {
+        "carbonKeyCode": 124,
+        "carbonModifiers": 6144
+      }
+    },
+    "legacyKey": "expandWindowEastComboKey",
+    "name": "command:default.name.right",
+    "visibleInGreenButtonMenu": {
+      "available": true,
+      "enabled": true
+    },
+    "visibleInMenuBar": {
+      "available": true,
+      "enabled": true
+    }
+  },
+  {
+    "activationArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [0,1],
+              [1,4]
+            ],
+            "id": "6B0C3309-0696-4444-8A6F-F8C92A5F30FB"
+          },
+          {
+            "frame": [
+              [11,1],
+              [1,4]
+            ],
+            "id": "4CEBDF30-8488-4000-9693-A03ADCF13372"
+          }
+        ]
+      },
+      "available": true,
+      "enabled": true
+    },
+    "axis": "vertical",
+    "category": "custom",
+    "id": "F3A70196-4F06-40EC-91EB-DA9A85396064",
+    "targetArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [0,0],
+              [12,12]
+            ],
+            "id": "04E80829-7618-43F3-A859-E2F5D675011F"
+          }
+        ]
+      },
+      "available": true
+    },
+    "keyboardShortcut": {
+      "available": true,
+      "enabled": true,
+      "shortcut": {
+        "carbonKeyCode": 126,
+        "carbonModifiers": 6144
+      }
+    },
+    "legacyKey": "expandWindowNorthComboKey",
+    "name": "command:default.name.up",
+    "visibleInGreenButtonMenu": {
+      "available": true,
+      "enabled": true
+    },
+    "visibleInMenuBar": {
+      "available": true,
+      "enabled": true
+    }
+  },
+  {
+    "activationArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [0,19],
+              [1,4]
+            ],
+            "id": "16C732A2-B08A-4A3D-8E70-B84B40223F06"
+          },
+          {
+            "frame": [
+              [11,19],
+              [1,4]
+            ],
+            "id": "189C8F6B-2C2E-4664-80C3-95D29E867DF8"
+          }
+        ]
+      },
+      "available": true,
+      "enabled": true
+    },
+    "axis": "vertical",
+    "category": "custom",
+    "id": "DB21454A-7A82-4CC8-96B3-27696C19838D",
+    "targetArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [0,12],
+              [12,12]
+            ],
+            "id": "6725AC4C-7F65-449D-8C63-D85DD9EC1581"
+          }
+        ]
+      },
+      "available": true
+    },
+    "keyboardShortcut": {
+      "available": true,
+      "enabled": true,
+      "shortcut": {
+        "carbonKeyCode": 125,
+        "carbonModifiers": 6144
+      }
+    },
+    "legacyKey": "expandWindowSouthComboKey",
+    "name": "command:default.name.down",
+    "visibleInGreenButtonMenu": {
+      "available": true,
+      "enabled": true
+    },
+    "visibleInMenuBar": {
+      "available": true,
+      "enabled": true
+    }
+  },
+  {
+    "activationArea": {
+      "area": {
+        "segments": []
+      },
+      "available": false,
+      "enabled": false
+    },
+    "axis": "vertical",
+    "category": "divider",
+    "id": "BF6852F9-1D9C-4DC6-998E-C2ED38ECDE22",
+    "targetArea": {
+      "available": false
+    },
+    "keyboardShortcut": {
+      "available": false,
+      "enabled": false
+    },
+    "visibleInGreenButtonMenu": {
+      "available": true,
+      "enabled": true
+    },
+    "visibleInMenuBar": {
+      "available": true,
+      "enabled": true
+    }
+  },
+  {
+    "activationArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [0,0],
+              [1,1]
+            ],
+            "id": "CBDD3668-BFA5-4A1F-AC47-EB2DCFAB47BC"
+          }
+        ]
+      },
+      "available": true,
+      "enabled": true
+    },
+    "axis": "vertical",
+    "category": "custom",
+    "id": "D2B01586-3EE6-4AC3-BC12-E03C8FFAE246",
+    "targetArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [0,0],
+              [6,12]
+            ],
+            "id": "77870F0F-02A8-4F03-B547-05C719F59B8D"
+          }
+        ]
+      },
+      "available": true
+    },
+    "keyboardShortcut": {
+      "available": true,
+      "enabled": true,
+      "shortcut": {
+        "carbonKeyCode": 32,
+        "carbonModifiers": 6144
+      }
+    },
+    "legacyKey": "expandWindowNorthWestComboKey",
+    "name": "command:default.name.topLeft",
+    "visibleInGreenButtonMenu": {
+      "available": true,
+      "enabled": true
+    },
+    "visibleInMenuBar": {
+      "available": true,
+      "enabled": true
+    }
+  },
+  {
+    "activationArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [11,0],
+              [1,1]
+            ],
+            "id": "260E9CFA-D430-4C84-BD53-580812C4BFC7"
+          }
+        ]
+      },
+      "available": true,
+      "enabled": true
+    },
+    "axis": "vertical",
+    "category": "custom",
+    "id": "16667619-ACF5-4E46-B2E8-C1BBF842AE93",
+    "targetArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [6,0],
+              [6,12]
+            ],
+            "id": "756DA63F-194F-44D4-B659-98321CE06B96"
+          }
+        ]
+      },
+      "available": true
+    },
+    "keyboardShortcut": {
+      "available": true,
+      "enabled": true,
+      "shortcut": {
+        "carbonKeyCode": 34,
+        "carbonModifiers": 6144
+      }
+    },
+    "legacyKey": "expandWindowNorthEastComboKey",
+    "name": "command:default.name.topRight",
+    "visibleInGreenButtonMenu": {
+      "available": true,
+      "enabled": true
+    },
+    "visibleInMenuBar": {
+      "available": true,
+      "enabled": true
+    }
+  },
+  {
+    "activationArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [0,23],
+              [1,1]
+            ],
+            "id": "A790A956-9069-4581-B4CA-EA3956A0A326"
+          }
+        ]
+      },
+      "available": true,
+      "enabled": true
+    },
+    "axis": "vertical",
+    "category": "custom",
+    "id": "90751A70-D0FE-4825-AF67-AA888105F4EE",
+    "targetArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [0,12],
+              [6,12]
+            ],
+            "id": "307FC374-BA82-4871-A7FB-60AD2A3A69DD"
+          }
+        ]
+      },
+      "available": true
+    },
+    "keyboardShortcut": {
+      "available": true,
+      "enabled": true,
+      "shortcut": {
+        "carbonKeyCode": 38,
+        "carbonModifiers": 6144
+      }
+    },
+    "legacyKey": "expandWindowSouthWestComboKey",
+    "name": "command:default.name.bottomLeft",
+    "visibleInGreenButtonMenu": {
+      "available": true,
+      "enabled": true
+    },
+    "visibleInMenuBar": {
+      "available": true,
+      "enabled": true
+    }
+  },
+  {
+    "activationArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [11,23],
+              [1,1]
+            ],
+            "id": "27A11979-D6BA-4321-8B71-12DB1E37333B"
+          }
+        ]
+      },
+      "available": true,
+      "enabled": true
+    },
+    "axis": "vertical",
+    "category": "custom",
+    "id": "5BC3A66A-E902-42A4-85B4-C95F00E7A471",
+    "targetArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [6,12],
+              [6,12]
+            ],
+            "id": "76C8823D-97DA-4872-B581-4CE6EC801604"
+          }
+        ]
+      },
+      "available": true
+    },
+    "keyboardShortcut": {
+      "available": true,
+      "enabled": true,
+      "shortcut": {
+        "carbonKeyCode": 40,
+        "carbonModifiers": 6144
+      }
+    },
+    "legacyKey": "expandWindowSouthEastComboKey",
+    "name": "command:default.name.bottomRight",
+    "visibleInGreenButtonMenu": {
+      "available": true,
+      "enabled": true
+    },
+    "visibleInMenuBar": {
+      "available": true,
+      "enabled": true
+    }
+  },
+  {
+    "activationArea": {
+      "area": {
+        "segments": []
+      },
+      "available": false,
+      "enabled": false
+    },
+    "axis": "vertical",
+    "category": "divider",
+    "id": "8F41ECBC-8CC9-47AB-8CCC-964CF61C4F9E",
+    "targetArea": {
+      "available": false
+    },
+    "keyboardShortcut": {
+      "available": false,
+      "enabled": false
+    },
+    "visibleInGreenButtonMenu": {
+      "available": true,
+      "enabled": true
+    },
+    "visibleInMenuBar": {
+      "available": true,
+      "enabled": true
+    }
+  },
+  {
+    "activationArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [0,5],
+              [1,3]
+            ],
+            "id": "5912B969-F889-45C4-9FD9-EC40CECF2E96"
+          },
+          {
+            "frame": [
+              [11,5],
+              [1,3]
+            ],
+            "id": "022B6CCB-A9BD-4B11-A66E-B7D3A2252AAF"
+          }
+        ]
+      },
+      "available": true,
+      "enabled": true
+    },
+    "axis": "vertical",
+    "category": "custom",
+    "id": "7DB761BD-2DAB-434A-B728-53538085FA8D",
+    "targetArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [0,0],
+              [12,8]
+            ],
+            "id": "48A894BD-A13C-4CE4-BDCD-0E84747BDF21"
+          }
+        ]
+      },
+      "available": true
+    },
+    "keyboardShortcut": {
+      "available": true,
+      "enabled": true,
+      "shortcut": {
+        "carbonKeyCode": 2,
+        "carbonModifiers": 6144
+      }
+    },
+    "legacyKey": "expandWindowLeftThirdComboKey",
+    "name": "command:default.name.topThird",
+    "visibleInGreenButtonMenu": {
+      "available": true,
+      "enabled": true
+    },
+    "visibleInMenuBar": {
+      "available": true,
+      "enabled": true
+    }
+  },
+  {
+    "activationArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [0,10],
+              [1,4]
+            ],
+            "id": "0C3E3FF1-9841-4602-A648-2443F6F2224E"
+          },
+          {
+            "frame": [
+              [11,10],
+              [1,4]
+            ],
+            "id": "8AFC1A8B-3B26-4B2D-A9D6-F3C6B65FC73F"
+          }
+        ]
+      },
+      "available": true,
+      "enabled": true
+    },
+    "axis": "vertical",
+    "category": "custom",
+    "id": "9516C20A-5E74-48AB-81DC-503351F05130",
+    "targetArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [0,8],
+              [12,8]
+            ],
+            "id": "9EB4763D-147F-461C-8A6D-426C8456DBF0"
+          }
+        ]
+      },
+      "available": true
+    },
+    "keyboardShortcut": {
+      "available": true,
+      "enabled": true,
+      "shortcut": {
+        "carbonKeyCode": 3,
+        "carbonModifiers": 6144
+      }
+    },
+    "legacyKey": "expandWindowCenterThirdComboKey",
+    "name": "command:default.name.centerThird",
+    "visibleInGreenButtonMenu": {
+      "available": true,
+      "enabled": true
+    },
+    "visibleInMenuBar": {
+      "available": true,
+      "enabled": true
+    }
+  },
+  {
+    "activationArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [0,16],
+              [1,3]
+            ],
+            "id": "1E37E5CD-FA17-406E-810C-9347C99E3831"
+          },
+          {
+            "frame": [
+              [11,16],
+              [1,3]
+            ],
+            "id": "0B87C4E2-7231-4639-B3A0-55B396B79F87"
+          }
+        ]
+      },
+      "available": true,
+      "enabled": true
+    },
+    "axis": "vertical",
+    "category": "custom",
+    "id": "B593C418-D2E2-4D3B-B809-4FA58A02FFAE",
+    "targetArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [0,16],
+              [12,8]
+            ],
+            "id": "F3CB4E87-CA62-4B5F-8931-30CBC2671F7C"
+          }
+        ]
+      },
+      "available": true
+    },
+    "keyboardShortcut": {
+      "available": true,
+      "enabled": true,
+      "shortcut": {
+        "carbonKeyCode": 5,
+        "carbonModifiers": 6144
+      }
+    },
+    "legacyKey": "expandWindowRightThirdComboKey",
+    "name": "command:default.name.bottomThird",
+    "visibleInGreenButtonMenu": {
+      "available": true,
+      "enabled": true
+    },
+    "visibleInMenuBar": {
+      "available": true,
+      "enabled": true
+    }
+  },
+  {
+    "activationArea": {
+      "area": {
+        "segments": []
+      },
+      "available": false,
+      "enabled": false
+    },
+    "axis": "vertical",
+    "category": "divider",
+    "id": "1263AD3B-D7FA-5D56-D3DB-23D8A170D566",
+    "targetArea": {
+      "available": false
+    },
+    "keyboardShortcut": {
+      "available": false,
+      "enabled": false
+    },
+    "visibleInGreenButtonMenu": {
+      "available": true,
+      "enabled": true
+    },
+    "visibleInMenuBar": {
+      "available": true,
+      "enabled": true
+    }
+  },
+  {
+    "activationArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [0,8],
+              [1,2]
+            ],
+            "id": "CBB68BD6-3A06-475C-AEA8-764A27127BD2"
+          },
+          {
+            "frame": [
+              [11,8],
+              [1,2]
+            ],
+            "id": "923A2842-B126-4C0A-A9F3-3BC1C4283670"
+          }
+        ]
+      },
+      "available": true,
+      "enabled": true
+    },
+    "axis": "vertical",
+    "category": "custom",
+    "id": "93E1F823-4FC1-45F6-8D14-F17387F6AC95",
+    "targetArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [0,0],
+              [12,16]
+            ],
+            "id": "2F36A7C9-B2EA-436A-A9D4-1C209D87F596"
+          }
+        ]
+      },
+      "available": true
+    },
+    "keyboardShortcut": {
+      "available": true,
+      "enabled": true,
+      "shortcut": {
+        "carbonKeyCode": 14,
+        "carbonModifiers": 6144
+      }
+    },
+    "legacyKey": "expandWindowLeftTwoThirdsComboKey",
+    "name": "command:default.name.topTwoThirds",
+    "visibleInGreenButtonMenu": {
+      "available": true,
+      "enabled": true
+    },
+    "visibleInMenuBar": {
+      "available": true,
+      "enabled": true
+    }
+  },
+  {
+    "activationArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [1,11],
+              [1,2]
+            ],
+            "id": "C705C67B-1B14-4B5E-B940-114C55A5A847"
+          },
+          {
+            "frame": [
+              [10,11],
+              [1,2]
+            ],
+            "id": "4691615D-B991-41A0-9658-AB97484DC732"
+          }
+        ]
+      },
+      "available": true,
+      "enabled": true
+    },
+    "axis": "vertical",
+    "category": "custom",
+    "id": "FBACF53C-E676-4ABA-870C-E1F224079410",
+    "targetArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [0,4],
+              [12,16]
+            ],
+            "id": "5C5E62CA-F44A-44BC-8261-BF9831154C9E"
+          }
+        ]
+      },
+      "available": true
+    },
+    "keyboardShortcut": {
+      "available": true,
+      "enabled": true,
+      "shortcut": {
+        "carbonKeyCode": 15,
+        "carbonModifiers": 6144
+      }
+    },
+    "name": "command:default.name.centerTwoThirds",
+    "visibleInGreenButtonMenu": {
+      "available": true,
+      "enabled": true
+    },
+    "visibleInMenuBar": {
+      "available": true,
+      "enabled": true
+    }
+  },
+  {
+    "activationArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [0,14],
+              [1,2]
+            ],
+            "id": "62D45FCA-8CCD-498A-87A1-EDC59A8D260E"
+          },
+          {
+            "frame": [
+              [11,14],
+              [1,2]
+            ],
+            "id": "0B8ED245-3801-479A-BB7E-2C0A8A01E1FA"
+          }
+        ]
+      },
+      "available": true,
+      "enabled": true
+    },
+    "axis": "vertical",
+    "category": "custom",
+    "id": "DC274349-5C73-46F5-AD2C-F91A7073D760",
+    "targetArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [0,8],
+              [12,16]
+            ],
+            "id": "82A2C251-C7FF-4605-8543-874BBD767FAD"
+          }
+        ]
+      },
+      "available": true
+    },
+    "keyboardShortcut": {
+      "available": true,
+      "enabled": true,
+      "shortcut": {
+        "carbonKeyCode": 17,
+        "carbonModifiers": 6144
+      }
+    },
+    "legacyKey": "expandWindowRightTwoThirdsComboKey",
+    "name": "command:default.name.bottomTwoThirds",
+    "visibleInGreenButtonMenu": {
+      "available": true,
+      "enabled": true
+    },
+    "visibleInMenuBar": {
+      "available": true,
+      "enabled": true
+    }
+  },
+  {
+    "activationArea": {
+      "area": {
+        "segments": []
+      },
+      "available": false,
+      "enabled": false
+    },
+    "axis": "vertical",
+    "category": "divider",
+    "id": "E510A288-CA00-4698-AA2B-A037A83B1873",
+    "targetArea": {
+      "available": false
+    },
+    "keyboardShortcut": {
+      "available": false,
+      "enabled": false
+    },
+    "visibleInGreenButtonMenu": {
+      "available": true,
+      "enabled": true
+    },
+    "visibleInMenuBar": {
+      "available": true,
+      "enabled": true
+    }
+  },
+  {
+    "activationArea": {
+      "area": {
+        "segments": []
+      },
+      "available": false,
+      "enabled": false
+    },
+    "axis": "vertical",
+    "category": "divider",
+    "id": "BC4D84F1-ED8A-44EB-9B42-14C0AA7350BB",
+    "targetArea": {
+      "available": false
+    },
+    "keyboardShortcut": {
+      "available": false,
+      "enabled": false
+    },
+    "visibleInGreenButtonMenu": {
+      "available": true,
+      "enabled": true
+    },
+    "visibleInMenuBar": {
+      "available": true,
+      "enabled": true
+    }
+  },
+  {
+    "activationArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [1,0],
+              [10,1]
+            ],
+            "id": "B9541DA4-4CE9-11EE-BE56-0242AC120002"
+          }
+        ]
+      },
+      "available": true,
+      "enabled": true
+    },
+    "axis": "vertical",
+    "category": "custom",
+    "id": "21F97F6D-77CC-4E5E-9637-6C6917CBBA76",
+    "targetArea": {
+      "area": {
+        "segments": [
+          {
+            "frame": [
+              [0,0],
+              [12,24]
+            ],
+            "id": "A4833456-4D60-11EE-BE56-0242AC120002"
+          }
+        ]
+      },
+      "available": true
+    },
+    "keyboardShortcut": {
+      "available": true,
+      "enabled": true,
+      "shortcut": {
+        "carbonKeyCode": 36,
+        "carbonModifiers": 6144
+      }
+    },
+    "legacyKey": "maximizeWindowComboKey",
+    "name": "command:default.name.maximize",
+    "visibleInGreenButtonMenu": {
+      "available": true,
+      "enabled": true
+    },
+    "visibleInMenuBar": {
+      "available": true,
+      "enabled": true
+    }
+  },
+  {
+    "activationArea": {
+      "area": {
+        "segments": []
+      },
+      "available": false,
+      "enabled": false
+    },
+    "axis": "vertical",
+    "category": "special",
+    "id": "999B5F8D-74CA-478C-A713-1969E900F5E3",
+    "targetArea": {
+      "available": false
+    },
+    "keyboardShortcut": {
+      "available": true,
+      "enabled": true,
+      "shortcut": {
+        "carbonKeyCode": 8,
+        "carbonModifiers": 6144
+      }
+    },
+    "legacyKey": "centerWindowComboKey",
+    "name": "command:default.name.center",
+    "specialType": "center",
+    "visibleInGreenButtonMenu": {
+      "available": true,
+      "enabled": true
+    },
+    "visibleInMenuBar": {
+      "available": true,
+      "enabled": true
+    }
+  },
+  {
+    "activationArea": {
+      "area": {
+        "segments": []
+      },
+      "available": false,
+      "enabled": false
+    },
+    "axis": "vertical",
+    "category": "special",
+    "id": "54C5531D-09BA-4F2F-BAB8-5E8562D92759",
+    "targetArea": {
+      "available": false
+    },
+    "keyboardShortcut": {
+      "available": true,
+      "enabled": true,
+      "shortcut": {
+        "carbonKeyCode": 51,
+        "carbonModifiers": 6144
+      }
+    },
+    "legacyKey": "restoreWindowComboKey",
+    "name": "command:default.name.restore",
+    "specialType": "restore",
+    "visibleInGreenButtonMenu": {
+      "available": true,
+      "enabled": true
+    },
+    "visibleInMenuBar": {
+      "available": true,
+      "enabled": true
+    }
+  }
+]

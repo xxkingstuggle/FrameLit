@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>adjacentAreas</key>
+	<false/>
+	<key>clearLocalStore</key>
+	<false/>
+	<key>clearRemoteStore</key>
+	<false/>
+	<key>displayDisabledCommandButton</key>
+	<true/>
+	<key>dummyReview</key>
+	<false/>
+	<key>forceMigration</key>
+	<false/>
+	<key>lastSyncTimestamp</key>
+	<false/>
+	<key>overrideOriginalVersion</key>
+	<true/>
+	<key>settingsWindowAutoOpen</key>
+	<false/>
+	<key>stayOnTop</key>
+	<false/>
+</dict>
+</plist>

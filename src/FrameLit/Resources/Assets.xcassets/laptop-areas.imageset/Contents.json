@@ -1,0 +1,18 @@
+{
+  "images" : [
+    {
+      "filename" : "laptop-areas_t0_1.png",
+      "idiom" : "mac",
+      "scale" : "1x"
+    },
+    {
+      "filename" : "laptop-areas_t1_2.png",
+      "idiom" : "mac",
+      "scale" : "2x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
